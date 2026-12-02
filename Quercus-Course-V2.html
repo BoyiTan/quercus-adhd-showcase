@@ -148,6 +148,7 @@ dialog::backdrop{cursor:pointer}
         <a class="demo-btn" href="Faculty-Guideline-V2.html">Faculty guideline</a>
         <button id="sample-file-control" type="button" class="demo-btn demo-btn-context" data-action="sample-file" hidden>Use sample PDF</button>
         <button id="release-feedback-control" type="button" class="demo-btn demo-btn-context" data-action="release-feedback" hidden>Release sample feedback</button>
+        <button id="graded-state-control" type="button" class="demo-btn demo-btn-context" data-action="graded-state">Skip to graded state</button>
         <button type="button" class="demo-btn demo-btn-quiet" data-action="reset">Restart demo</button>
       </div>
     </div>
@@ -1097,6 +1098,7 @@ window.__assetUrl = function (p) {
     document.querySelectorAll('[data-setup]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.setup === state.setup)));
     document.getElementById('setup-note').textContent = state.setup === 'before' ? `${C.before.label}${view.fallback ? ` ${C.before.fallbackNotice}` : ''}` : 'After setup: a fictional, consistently organized course. This local simulation is not connected to Quercus.';
     document.getElementById('sample-file-control').hidden = route !== 'submit';
+    document.getElementById('graded-state-control').hidden = state.feedbackReleased;
     const release = document.getElementById('release-feedback-control');
     release.hidden = !submitted();
     release.disabled = !submitted() || (state.feedbackReleased && (state.gradeAttempt || 1) >= latest().attempt);
@@ -1157,6 +1159,10 @@ window.__assetUrl = function (p) {
       case 'sample-file': choose({ name: 'Accessibility_analysis_sample.pdf', size: 2161 }, true); break;
       case 'remove-file': pending.splice(Number(control.dataset.fileIndex), 1); fileError = ''; document.getElementById('file-upload').value = ''; document.getElementById('file-result').innerHTML = fileSelection(); document.getElementById('file-upload').focus(); announce('Demo: file removed. Nothing submitted.'); break;
       case 'cancel-upload': pending = []; commentDraft = ''; fileError = ''; go('assignment/m1'); break;
+      case 'graded-state':
+        if (!submitted()) { state.submissions.push({ id: String(Date.now()), files: [{ name: 'Accessibility_analysis_sample.pdf', size: 2161, sample: true }], at: demoNow(), comment: '', attempt: 1 }); pending = []; commentDraft = ''; fileError = ''; }
+        state.feedbackReleased = true; state.gradeAttempt = latest().attempt; state.gradeComments = false; state.gradeRubric = false;
+        go('grades'); announce('Demo: sample PDF submitted and sample score, comments and rubric results released. Open the comment or rubric icon next to the score.'); break;
       case 'release-feedback': if (submitted()) { state.feedbackReleased = true; state.gradeAttempt = latest().attempt; go('grades'); announce('Demo: sample score, comments and rubric results released together.'); } break;
       case 'show-rubric': document.getElementById('rubric-dialog-content').innerHTML = rubric(assignmentById('m1'), state.feedbackReleased, 'modal'); document.getElementById('rubric-dialog').showModal(); break;
       case 'webcam': context('Use Webcam is part of the native upload interface. Camera capture is outside this PDF assignment demonstration; no camera access is requested.'); break;
