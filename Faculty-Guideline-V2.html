@@ -167,6 +167,11 @@ dialog.side-sheet::backdrop{background:rgba(13,29,40,.42)}
 .quick-list{grid-template-columns:1fr;max-width:820px;gap:0;padding-left:0;list-style:none;counter-reset:qs}
 .quick-list li{counter-increment:qs;display:flex;gap:14px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #e3e7ea}
 .quick-list li::before{content:counter(qs);flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--navy);font-weight:700;margin-top:4px}
+.media-prep{margin:0 0 24px;border-left:4px solid var(--blue,#0e68b3)}
+.media-prep h3{margin:4px 0 8px}
+.media-prep .use-steps{margin:12px 0}
+.media-prep-status{margin:0;padding:12px 14px;background:#fff8e1;border:1px solid #e6c766;border-radius:4px;color:#273540}
+@media print{.media-prep{break-inside:avoid;box-shadow:none}}
 
 </style>
 </head>
@@ -255,6 +260,17 @@ dialog.side-sheet::backdrop{background:rgba(13,29,40,.42)}
         <li>Open the Rich Content Editor's HTML view, paste a fragment and replace every placeholder.</li>
         <li>Return to the visual editor, review the structure and links, then configure the native settings separately.</li>
       </ol>
+      <section class="template-panel media-prep" aria-labelledby="media-prep-title">
+        <p class="eyebrow">Before you paste · only if you add a recording</p>
+        <h3 id="media-prep-title">Get the MyMedia link or embed code first</h3>
+        <p>The "Reading with optional recording" fragment needs a link or embed code for your video. Have it ready before you open the HTML view.</p>
+        <ol class="use-steps">
+          <li>At <a href="https://mymedia.library.utoronto.ca" target="_blank" rel="noopener">mymedia.library.utoronto.ca</a>, sign in with your UTORid, open the recording and select Share.</li>
+          <li><strong>To link it:</strong> copy the Permanent Play Link. In Modules, select <strong>+</strong> › External URL, paste the link, add the length to the name (for example "Lecture 1 (15 min)") and tick Load in a new tab.</li>
+          <li><strong>To play it on a Page:</strong> copy the Embed Code, switch the Rich Content Editor to the raw HTML editor and paste it where the fragment says [Embedded captioned recording].</li>
+        </ol>
+        <p class="media-prep-status"><strong>Not tested by our team.</strong> Steps follow U of T Mississauga's guide <a href="https://instructech.utm.utoronto.ca/instructor/quercus/coursecontent/mymedia" target="_blank" rel="noopener">Add a MyMedia Recording to Quercus</a>. In a sample course we saw the External URL option and the raw HTML editor, but we did not sign in to MyMedia or check that an embedded video plays after saving. Make sure the recording has captions or a transcript before you publish.</p>
+      </section>
       <div class="template-stack" id="snippet-list"></div>
     </section>
 
