@@ -25,7 +25,7 @@ button,input,textarea{font:inherit}
 .student-link{color:#fff;font-weight:700;text-decoration:none;border:1px solid rgba(255,255,255,.75);border-radius:3px;padding:8px 12px}
 .student-link:hover{color:#fff;background:rgba(255,255,255,.13)}
 main{display:block}
-.intro,.section-nav,.guide-section,.references,.guide-footer{max-width:1120px;margin-left:auto;margin-right:auto}
+.guide-footer{max-width:1240px;margin-left:auto;margin-right:auto}
 .intro{padding:64px 32px 46px}
 .project-disclaimer{max-width:960px;margin:0 0 24px;padding:12px 16px;border-left:5px solid #8a5a00;background:#fff4cf;color:#2d3b45;font-size:1rem;line-height:1.5;font-weight:700}
 .eyebrow{margin:0 0 10px;text-transform:uppercase;letter-spacing:.1em;font-size:.75rem;font-weight:700;color:var(--blue)}
@@ -39,8 +39,6 @@ h1{font-size:clamp(2.15rem,5vw,4rem);max-width:870px;margin-bottom:18px;letter-s
 .button.secondary{background:#fff;border-color:#8b969e;color:#253744}.button.secondary:hover{background:#f1f3f4;color:#17232c}
 .scope-note{max-width:980px;background:var(--pale);border-left:5px solid var(--blue);padding:18px 20px;margin:26px 0;font-weight:700}
 .limitations-list{max-width:930px;padding-left:24px}.limitations-list li+li{margin-top:8px}
-.section-nav{display:flex;gap:19px;flex-wrap:wrap;padding:20px 32px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);font-size:.875rem;font-weight:700}
-.section-nav a{text-decoration:none}
 .guide-section{padding:52px 32px;border-bottom:1px solid #dde1e4}
 .section-title{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:18px}
 .section-title h2{font-size:2rem;margin:0}
@@ -96,8 +94,8 @@ dialog::backdrop{background:rgba(13,29,40,.58)}
 dialog form{float:right;margin:0 0 10px 20px}dialog h2{margin:0 0 10px}
 #manual-copy-source{width:100%;min-height:330px;padding:13px;border:1px solid #8e999f;border-radius:3px;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 
-@media(max-width:820px){.decision-grid,.limit-grid,.quick-list{grid-template-columns:1fr}.template-heading{display:block}.template-actions{justify-content:flex-start;margin-top:14px}.section-title{align-items:flex-start;flex-wrap:wrap}.header-inner{padding-left:22px;padding-right:22px}.intro,.section-nav,.guide-section,.references,.guide-footer{padding-left:22px;padding-right:22px}}
-@media(max-width:520px){:root{scroll-padding-top:100px}.header-inner{min-height:82px;gap:12px}.guide-name strong{font-size:.95rem}.guide-name span{font-size:.7rem}.student-link{font-size:.875rem;text-align:right;padding:7px 9px}.intro{padding-top:37px;padding-bottom:30px}.intro h1{font-size:2.25rem}.lead{font-size:1rem}.section-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide-section{padding-top:38px;padding-bottom:38px}.section-title h2{font-size:1.65rem}.template-panel,.decision-card{padding:18px}.template-actions .button{width:100%}.guide-footer{flex-direction:column}.print-audit{width:100%}}
+@media(max-width:820px){.decision-grid,.limit-grid,.quick-list{grid-template-columns:1fr}.template-heading{display:block}.template-actions{justify-content:flex-start;margin-top:14px}.section-title{align-items:flex-start;flex-wrap:wrap}.header-inner{padding-left:22px;padding-right:22px}.intro,.guide-section,.references,.guide-footer{padding-left:22px;padding-right:22px}}
+@media(max-width:520px){:root{scroll-padding-top:100px}.header-inner{min-height:82px;gap:12px}.guide-name strong{font-size:.95rem}.guide-name span{font-size:.7rem}.student-link{font-size:.875rem;text-align:right;padding:7px 9px}.intro{padding-top:37px;padding-bottom:30px}.intro h1{font-size:2.25rem}.lead{font-size:1rem}.guide-section{padding-top:38px;padding-bottom:38px}.section-title h2{font-size:1.65rem}.template-panel,.decision-card{padding:18px}.template-actions .button{width:100%}.guide-footer{flex-direction:column}.print-audit{width:100%}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 @media print{@page{margin:15mm}.guide-header,.section-nav,.intro-actions,.template-actions,.copy-status,.guide-footer,.skip-link,dialog,.print-audit{display:none!important}body{background:#fff;color:#000}.intro,.guide-section,.references{max-width:none;margin:0;padding:16px 0}.intro h1{font-size:26px}.lead,.section-intro{font-size:11px;max-width:none}.scope-note{background:#fff;border:1px solid #999}.decision-grid,.limit-grid{display:block}.decision-card,.limit-card,.template-panel{box-shadow:none;margin:0 0 12px;padding:13px;break-inside:avoid}.source-details{display:none}.quick-list{display:block}.quick-list li{margin-bottom:5px}.checklist label{break-inside:avoid;padding:10px}.audit-table{min-width:0;font-size:9px}.audit-table th,.audit-table td{padding:7px}.audit-table input[type="text"]{min-width:0;border:0;border-bottom:1px solid #777;border-radius:0}.references{font-size:9px}.references li{margin-bottom:7px}.tag,.check-count{border:1px solid #777;background:#fff}body.audit-only .intro,body.audit-only .section-nav,body.audit-only .guide-section:not(#self-audit),body.audit-only .references,body.audit-only .guide-footer{display:none!important}body.audit-only #self-audit{padding-top:0;border:0}body.audit-only #self-audit .section-title{margin-bottom:8px}}
 
@@ -105,6 +103,70 @@ dialog form{float:right;margin:0 0 10px 20px}dialog h2{margin:0 0 10px}
 .decision-grid{grid-template-columns:1fr}.decision-card{padding:0;overflow:hidden}.decision-summary{cursor:pointer;padding:18px 22px;display:flex;align-items:flex-start;justify-content:space-between;gap:18px}.decision-summary::marker{color:var(--blue)}.decision-summary:focus-visible{outline:3px solid var(--blue);outline-offset:-4px}.decision-summary-text{min-width:0}.decision-title{display:block;font-size:1.16rem;font-weight:700;line-height:1.45;color:#1f2d38}.decision-action{display:block;margin-top:6px;color:#43515b;line-height:1.55}.decision-summary .decision-meta{flex:none;justify-content:flex-end;margin:0}.decision-card[open] .decision-summary{background:#f6f8f9;border-bottom:1px solid var(--border)}.decision-body{padding:0 22px 22px}.decision-body .field:first-child{border-top:0}.decision-body .card-foot{margin-bottom:0}
 @media(max-width:620px){.decision-summary{display:block;padding:16px 18px}.decision-summary .decision-meta{justify-content:flex-start;margin-top:12px}.decision-body{padding:0 18px 18px}}
 @media print{.decision-card{padding:0}.decision-summary{padding:10px 13px}.decision-action{font-size:10px}.decision-body{padding:0 13px 13px}}
+
+/* Faculty-friendly navigation: persistent sidebar + side-sheet overlays (Dec 2026 revision). */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.guide-layout{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:248px minmax(0,1fr);gap:0 40px;padding:0 32px}
+.guide-layout>main{min-width:0}
+.guide-sidebar{position:sticky;top:72px;align-self:start;max-height:calc(100vh - 72px);overflow-y:auto;padding:32px 0 24px}
+.sidebar-toggle{display:none}
+.section-nav ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--border)}
+.section-nav li{margin:0}
+.section-nav a{display:flex;gap:12px;align-items:flex-start;min-height:48px;padding:9px 12px 9px 14px;margin-left:-1px;border-left:4px solid transparent;color:#24333e;text-decoration:none;font-weight:700;line-height:1.3}
+.section-nav a:hover{background:var(--pale);color:var(--navy)}
+.section-nav a[aria-current]{border-left-color:var(--blue);background:var(--pale);color:var(--navy)}
+.nav-num{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;border:1px solid #8b969e;font-size:.85rem;color:#24333e;background:#fff}
+.section-nav a[aria-current] .nav-num{background:var(--blue);border-color:var(--blue);color:#fff}
+.nav-text{display:flex;flex-direction:column}.nav-text small{font-weight:400;color:var(--muted);font-size:.85rem;margin-top:2px}
+.intro{padding:48px 0 36px}
+.lead{max-width:760px;font-size:1.18rem;line-height:1.6;margin:0 0 10px}
+.lead-note{max-width:760px;color:#43515b;margin:0 0 4px}
+.guide-section{padding:48px 0}.references{padding:48px 0}
+.next-section{margin:32px 0 0;font-weight:700}.next-section a{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.check-row{display:flex;gap:10px;align-items:stretch}.check-row label{flex:1;min-width:0}
+.why-button,.text-link{font:inherit;cursor:pointer}
+.why-button{flex:none;min-width:120px;min-height:44px;border:1px solid #8b969e;border-radius:3px;background:#fff;color:var(--blue);font-weight:700;padding:8px 12px}
+.why-button:hover{background:var(--pale)}
+.text-link{background:none;border:0;padding:2px 0;color:var(--blue);text-decoration:underline;text-underline-offset:3px;min-height:32px}
+.quick-list a{display:inline-block;padding:6px 0;min-height:32px}
+/* Side sheet: opens from the right, keeps the page visible behind it. */
+dialog.side-sheet{position:fixed;inset:0 0 0 auto;margin:0;height:100%;max-height:100%;width:min(600px,100vw);max-width:100vw;border:0;border-left:1px solid var(--border);border-radius:0;padding:0;display:none;flex-direction:column;box-shadow:-12px 0 40px rgba(0,0,0,.22);color:var(--ink)}
+dialog.side-sheet[open]{display:flex}
+dialog.side-sheet::backdrop{background:rgba(13,29,40,.42)}
+.sheet-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:20px 24px 16px;border-bottom:1px solid var(--border);background:#f6f8f9}
+.sheet-head h2{font-size:1.35rem;margin:0}.sheet-head h2:focus{outline:none}.sheet-head h2:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.sheet-position{margin:0 0 6px;font-size:.85rem;font-weight:700;color:var(--blue)}
+.sheet-close{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;border:1px solid #8b969e;border-radius:3px;background:#fff;color:#24333e;font-weight:700;cursor:pointer}
+.sheet-close span{font-size:1.4rem;line-height:1}
+.sheet-close:hover{background:#eef1f3}
+.sheet-body{flex:1;overflow-y:auto;padding:4px 24px 24px}
+.sheet-body h3{font-size:.875rem;text-transform:uppercase;letter-spacing:.07em;color:var(--blue);margin:0 0 6px}
+#about-dialog .sheet-body h3{text-transform:none;letter-spacing:0;font-size:1.1rem;color:#1f2d38;margin:22px 0 8px}
+.sheet-action{font-size:1.1rem;font-weight:700;margin:18px 0 4px;color:#1f2d38}
+.sheet-body .field p,.sheet-body .field ul{font-size:1rem}
+.sheet-foot{display:flex;justify-content:space-between;gap:12px;padding:14px 24px;border-top:1px solid var(--border);background:#fff}
+.sheet-foot .button{min-height:44px}.sheet-foot #decision-next{margin-left:auto;text-align:left}
+@media (prefers-reduced-motion:no-preference){dialog.side-sheet[open]{animation:sheet-in .18s ease-out}@keyframes sheet-in{from{transform:translateX(24px);opacity:.6}to{transform:none;opacity:1}}}
+@media(max-width:959px){
+  .guide-layout{display:block;padding:0}
+  .guide-sidebar{position:sticky;top:72px;z-index:25;max-height:none;overflow:visible;padding:0;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 2px 6px rgba(0,0,0,.06)}
+  .sidebar-toggle{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:48px;padding:10px 22px;border:0;background:#fff;color:var(--navy);font-weight:700;cursor:pointer}
+  .sidebar-toggle::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-3px);margin-left:6px}
+  .sidebar-toggle[aria-expanded="true"]::after{transform:rotate(-135deg) translateY(-2px)}
+  .sidebar-current{margin-left:auto;font-weight:400;color:var(--muted)}
+  .section-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 8px 20px rgba(0,0,0,.15);max-height:70vh;overflow-y:auto;padding:8px 22px 12px}
+  .section-nav.is-open{display:block}
+  .section-nav ol{border-left:0}
+  main{padding:0 22px}
+  .intro{padding-top:32px}
+  :root{scroll-padding-top:136px}
+}
+@media(max-width:520px){.check-row{flex-direction:column}.why-button{width:100%}.sheet-head,.sheet-body,.sheet-foot{padding-left:18px;padding-right:18px}.sheet-foot{flex-wrap:wrap}.sheet-foot .button{flex:1 1 100%}}
+@media print{.guide-sidebar,.next-section,.why-button,.sheet-foot,.sheet-close,#decision-dialog{display:none!important}.guide-layout{display:block;padding:0}main{padding:0}#about-dialog{display:block!important;position:static;width:auto;height:auto;box-shadow:none;border:0;padding:0}#about-dialog .sheet-head{background:#fff;border:0;padding:0}#about-dialog .sheet-body{padding:0}.text-link{text-decoration:none;color:#000}}
+@media(max-width:520px){.guide-sidebar{top:82px}:root{scroll-padding-top:146px}}
+.quick-list{grid-template-columns:1fr;max-width:820px;gap:0;padding-left:0;list-style:none;counter-reset:qs}
+.quick-list li{counter-increment:qs;display:flex;gap:14px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #e3e7ea}
+.quick-list li::before{content:counter(qs);flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--navy);font-weight:700;margin-top:4px}
 
 </style>
 </head>
@@ -117,44 +179,59 @@ dialog form{float:right;margin:0 0 10px 20px}dialog h2{margin:0 0 10px}
     </div>
   </header>
 
+  <div class="guide-layout">
+  <aside class="guide-sidebar" aria-label="Guide navigation">
+    <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-expanded="false" aria-controls="section-nav"><span>Sections</span><span class="sidebar-current" id="sidebar-current">Start</span></button>
+    <nav class="section-nav" id="section-nav" aria-label="Guide sections">
+      <ol>
+        <li><a href="#quick-start"><span class="nav-num">1</span><span class="nav-text">Quick start<small>10 actions</small></span></a></li>
+        <li><a href="#recommendations"><span class="nav-num">2</span><span class="nav-text">Recommendations<small>15 cards</small></span></a></li>
+        <li><a href="#snippets"><span class="nav-num">3</span><span class="nav-text">Snippets<small>7 to copy</small></span></a></li>
+        <li><a href="#native-settings"><span class="nav-num">4</span><span class="nav-text">Native settings<small id="nav-native-count">0 of 9 checked</small></span></a></li>
+        <li><a href="#self-audit"><span class="nav-num">5</span><span class="nav-text">Self-audit<small>8 checks</small></span></a></li>
+        <li><a href="#platform-limits"><span class="nav-num">6</span><span class="nav-text">Platform limits<small>5 not fixable</small></span></a></li>
+        <li><a href="#references"><span class="nav-num">7</span><span class="nav-text">References<small>7 sources</small></span></a></li>
+      </ol>
+    </nav>
+  </aside>
+
   <main id="main" tabindex="-1">
     <section class="intro" aria-labelledby="guide-title">
       <p class="project-disclaimer">Student course project prototype. Not an official University of Toronto or Quercus page. All course data is fictional.</p>
       <p class="eyebrow">Existing features · predictable course content</p>
       <h1 id="guide-title">A practical Quercus course setup for faculty</h1>
-      <h2>Purpose &amp; scope</h2>
-      <p class="lead">This guideline shows how instructors can use features Quercus already has to make course content more predictable for students with ADHD, and likely for many others. It does not change the Quercus platform or students' notification settings. It is based on our group's research: a heuristic review of Quercus courses, public first-person posts, a podcast and four academic studies. We did not test it with students. Recommendations are phrased as what may help.</p>
+      <p class="lead">Use features Quercus already has to make your course more predictable for students with ADHD, and likely for many others. Start with the 10 quick actions; open any item for the reasons and limits without leaving your place.</p>
+      <p class="lead-note">Research-informed, not tested with students. It does not change Quercus or students' notification settings.</p>
       <div class="intro-actions">
         <a class="button primary" href="#quick-start">Start the 15-minute checklist</a>
+        <button class="button secondary" id="about-open" type="button" aria-haspopup="dialog">About this guide and its limits</button>
         <button class="button secondary" id="print-guide" type="button">Print this guide</button>
       </div>
-      <p class="scope-note" id="evidence-strength"></p>
-      <h2>Research limitations</h2>
-      <ul class="limitations-list">
-        <li>No ethics approval, so no interviews or usability tests.</li>
-        <li>Reddit posts reflect frustrated moments and may not represent all students.</li>
-        <li>We lack instructor and administrator perspectives.</li>
-        <li>Subject-matter expert feedback from two U of T accessibility staff members has been requested but not yet received.</li>
-      </ul>
-      <p><strong>Do not assume students have a diagnosis or are registered with Accessibility Services; these practices are for everyone.</strong></p>
     </section>
 
-    <nav class="section-nav" aria-label="Guide sections">
-      <a href="#quick-start">01 · Quick start</a>
-      <a href="#recommendations">02 · Recommendations</a>
-      <a href="#snippets">03 · Snippets</a>
-      <a href="#native-settings">04 · Native settings</a>
-      <a href="#self-audit">05 · Self-audit</a>
-      <a href="#platform-limits">06 · Platform limits</a>
-      <a href="#references">07 · References</a>
-    </nav>
+    <dialog id="about-dialog" class="side-sheet" aria-labelledby="about-title">
+      <div class="sheet-head"><h2 id="about-title" tabindex="-1">About this guide</h2><button class="sheet-close" type="button" data-close-dialog><span aria-hidden="true">&times;</span> Close</button></div>
+      <div class="sheet-body">
+        <h3>Purpose &amp; scope</h3>
+        <p>This guideline shows how instructors can use features Quercus already has to make course content more predictable for students with ADHD, and likely for many others. It does not change the Quercus platform or students' notification settings. It is based on our group's research: a heuristic review of Quercus courses, public first-person posts, a podcast and four academic studies. We did not test it with students. Recommendations are phrased as what may help.</p>
+        <p class="scope-note" id="evidence-strength"></p>
+        <h3>Research limitations</h3>
+        <ul class="limitations-list">
+          <li>No ethics approval, so no interviews or usability tests.</li>
+          <li>Reddit posts reflect frustrated moments and may not represent all students.</li>
+          <li>We lack instructor and administrator perspectives.</li>
+          <li>Subject-matter expert feedback from two U of T accessibility staff members has been requested but not yet received.</li>
+        </ul>
+        <p><strong>Do not assume students have a diagnosis or are registered with Accessibility Services; these practices are for everyone.</strong></p>
+      </div>
+    </dialog>
 
     <section class="guide-section" id="quick-start" aria-labelledby="quick-start-title">
       <div class="section-title">
         <div><p class="eyebrow">01 / 15-minute quick start</p><h2 id="quick-start-title">Make the highest-impact checks first</h2></div>
         <span class="tag">10 actions</span>
       </div>
-      <p class="section-intro">Each action links to its full recommendation, evidence label and platform boundary.</p>
+      <p class="section-intro">Work down the list. Select an action to see what to do, why, and the platform limit in a side panel; use Next to move on without losing your place.</p>
       <ol class="quick-list" id="quick-start-list"></ol>
     </section>
 
@@ -228,9 +305,16 @@ dialog form{float:right;margin:0 0 10px 20px}dialog h2{margin:0 0 10px}
       </ol>
     </section>
   </main>
+  </div>
 
   <footer class="guide-footer"><span>Group 6 · Faculty guideline · Local prototype</span><a href="Quercus-Course-V2.html#home">Return to student demonstration</a></footer>
   <div class="copy-status" id="copy-status" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <dialog id="decision-dialog" class="side-sheet" aria-labelledby="decision-dialog-title">
+    <div class="sheet-head"><div><p class="sheet-position" id="decision-position"></p><h2 id="decision-dialog-title" tabindex="-1"></h2></div><button class="sheet-close" type="button" data-close-dialog><span aria-hidden="true">&times;</span> Close</button></div>
+    <div class="sheet-body" id="decision-dialog-body"></div>
+    <div class="sheet-foot"><button class="button secondary" type="button" id="decision-prev">Previous</button><button class="button primary" type="button" id="decision-next">Next</button></div>
+  </dialog>
 
   <dialog id="copy-dialog" aria-labelledby="copy-dialog-title" aria-describedby="copy-dialog-help">
     <form method="dialog"><button class="button secondary close-dialog" type="submit">Close</button></form>
@@ -813,7 +897,7 @@ window.__assetUrl = function (p) {
     list.innerHTML = quickStartIds.map(function (id) {
       var decision = decisionById(id);
       if (!decision) return '';
-      return '<li><a href="#decision-' + escapeHTML(id) + '">' + escapeHTML(firstSentence(decision.what)) + '</a></li>';
+      return '<li><a href="#decision-' + escapeHTML(id) + '" data-open-decision="' + escapeHTML(id) + '" data-context="quick" aria-haspopup="dialog">' + escapeHTML(firstSentence(decision.what)) + '</a></li>';
     }).join('');
   }
 
@@ -827,21 +911,24 @@ window.__assetUrl = function (p) {
   }
 
   function renderDecisionCard(decision) {
-    var refs = decision.evidence && Array.isArray(decision.evidence.refs) && decision.evidence.refs.length
-      ? ' · ' + decision.evidence.refs.join(', ')
-      : '';
     var inference = decision.inference
       ? '<span class="pill inference">Extension beyond the report\'s recommendations</span>'
       : '';
     return '<details class="decision-card" id="decision-' + escapeHTML(decision.id) + '">' +
       '<summary class="decision-summary"><span class="decision-summary-text"><span class="decision-title">' + escapeHTML(decision.id + ' · ' + decision.title) + '</span><span class="decision-action">' + escapeHTML(firstSentence(decision.what)) + '</span></span><span class="decision-meta"><span class="pill">' + escapeHTML(decision.findings.join(' · ')) + '</span>' + inference + '</span></summary>' +
-      '<div class="decision-body">' +
-      '<div class="field"><h5>Evidence basis</h5><ul>' + evidenceList(decision) + '</ul></div>' +
-      '<div class="field"><h5>Our design inference</h5><p>' + escapeHTML(decision.why) + '</p></div>' +
-      '<div class="field"><h5>Faculty action</h5><p>' + escapeHTML(decision.what) + '</p><p class="where"><strong>Where:</strong> ' + escapeHTML(decision.where) + '</p></div>' +
-      '<div class="field"><h5>Platform boundary</h5><p class="boundary"><strong>Control:</strong> ' + escapeHTML(decision.control) + '<br><strong>Evidence:</strong> ' + escapeHTML((decision.evidence ? decision.evidence.type : 'unverified') + refs) + '</p><p>' + escapeHTML(decision.caution) + '</p></div>' +
-      '<p class="card-foot">Research-informed recommendation · Not tested with students or in a live course</p>' +
-      '</div></details>';
+      '<div class="decision-body">' + decisionFields(decision, 'h5') + '</div></details>';
+  }
+
+  function decisionFields(decision, level) {
+    var refs = decision.evidence && Array.isArray(decision.evidence.refs) && decision.evidence.refs.length
+      ? ' · ' + decision.evidence.refs.join(', ')
+      : '';
+    var h = function (text) { return '<' + level + '>' + text + '</' + level + '>'; };
+    return '<div class="field">' + h('Evidence basis') + '<ul>' + evidenceList(decision) + '</ul></div>' +
+      '<div class="field">' + h('Our design inference') + '<p>' + escapeHTML(decision.why) + '</p></div>' +
+      '<div class="field">' + h('Faculty action') + '<p>' + escapeHTML(decision.what) + '</p><p class="where"><strong>Where:</strong> ' + escapeHTML(decision.where) + '</p></div>' +
+      '<div class="field">' + h('Platform boundary') + '<p class="boundary"><strong>Control:</strong> ' + escapeHTML(decision.control) + '<br><strong>Evidence:</strong> ' + escapeHTML((decision.evidence ? decision.evidence.type : 'unverified') + refs) + '</p><p>' + escapeHTML(decision.caution) + '</p></div>' +
+      '<p class="card-foot">Research-informed recommendation · Not tested with students or in a live course</p>';
   }
 
   function renderRecommendations() {
@@ -868,7 +955,7 @@ window.__assetUrl = function (p) {
         '<div class="template-heading"><div><p class="small-label">Rich Content Editor HTML</p><h3>' + escapeHTML(meta.title) + '</h3></div>' +
         '<div class="template-actions"><button class="button primary" type="button" data-copy="' + escapeHTML(key) + '">Copy HTML</button><button class="button secondary" type="button" data-manual="' + escapeHTML(key) + '">Select HTML</button><button class="button secondary" type="button" data-download="' + escapeHTML(key) + '">Download .html</button></div></div>' +
         '<p class="template-purpose">' + escapeHTML(meta.purpose) + '</p>' +
-        '<p class="template-mapping"><strong>Related decisions:</strong> ' + escapeHTML(meta.decisions.join(', ')) + '</p>' +
+        '<p class="template-mapping"><strong>Related decisions:</strong> ' + meta.decisions.map(function (id) { return '<button class="text-link" type="button" data-open-decision="' + escapeHTML(id) + '" data-context="snippet-' + escapeHTML(key) + '" aria-haspopup="dialog">' + escapeHTML(id) + (decisionById(id) ? ' · ' + escapeHTML(decisionById(id).title) : '') + '</button>'; }).join(', ') + '</p>' +
         '<details class="source-details"><summary>View HTML source</summary><pre tabindex="0" aria-label="' + escapeHTML(meta.title) + ' HTML source">' + escapeHTML(snippets[key].trim()) + '</pre></details>' +
         '</article>';
     }).join('');
@@ -897,6 +984,8 @@ window.__assetUrl = function (p) {
     var boxes = Array.from(document.querySelectorAll('#native-checklist input[type="checkbox"]'));
     var checked = boxes.filter(function (box) { return box.checked; }).length;
     document.getElementById('native-counter').textContent = checked + ' of ' + boxes.length + ' checked';
+    var navCount = document.getElementById('nav-native-count');
+    if (navCount) navCount.textContent = checked + ' of ' + boxes.length + ' checked';
   }
 
   function renderNativeChecklist() {
@@ -905,7 +994,7 @@ window.__assetUrl = function (p) {
     container.innerHTML = nativeChecklistIds.map(function (id) {
       var decision = decisionById(id);
       if (!decision) return '';
-      return '<label><input type="checkbox" data-native-id="' + escapeHTML(id) + '"' + (state[id] ? ' checked' : '') + '><span><strong>' + escapeHTML(id + ' · ' + decision.title) + '</strong>' + escapeHTML(decision.where + ': ' + firstSentence(decision.what)) + '<small>Not tested in a live course.</small></span></label>';
+      return '<div class="check-row"><label><input type="checkbox" data-native-id="' + escapeHTML(id) + '"' + (state[id] ? ' checked' : '') + '><span><strong>' + escapeHTML(id + ' · ' + decision.title) + '</strong>' + escapeHTML(decision.where + ': ' + firstSentence(decision.what)) + '<small>Not tested in a live course.</small></span></label><button class="why-button" type="button" data-open-decision="' + escapeHTML(id) + '" data-context="native" aria-haspopup="dialog">Why and how<span class="sr-only">: ' + escapeHTML(decision.title) + '</span></button></div>';
     }).join('');
     container.querySelectorAll('input[type="checkbox"]').forEach(function (box) {
       box.addEventListener('change', function () {
@@ -1034,12 +1123,6 @@ window.__assetUrl = function (p) {
       var target = document.getElementById(window.location.hash.slice(1));
       if (target && target.matches('details.decision-card')) target.open = true;
     }
-    document.getElementById('quick-start-list').addEventListener('click', function (event) {
-      var link = event.target.closest('a[href^="#decision-"]');
-      if (!link) return;
-      var target = document.getElementById(link.getAttribute('href').slice(1));
-      if (target) target.open = true;
-    });
     window.addEventListener('hashchange', openHashDecision);
     openHashDecision();
   }
@@ -1049,6 +1132,122 @@ window.__assetUrl = function (p) {
     dialog.addEventListener('close', function () {
       if (dialogReturnFocus && typeof dialogReturnFocus.focus === 'function') dialogReturnFocus.focus();
       dialogReturnFocus = null;
+    });
+  }
+
+  var sheetReturnFocus = null;
+  var sheetList = [];
+  var sheetIndex = 0;
+
+  function contextList(context) {
+    if (context === 'quick') return quickStartIds.slice();
+    if (context === 'native') return nativeChecklistIds.slice();
+    if (context && context.indexOf('snippet-') === 0) {
+      var meta = snippetMeta[context.slice(8)];
+      return meta ? meta.decisions.slice() : [];
+    }
+    return decisions.map(function (d) { return d.id; });
+  }
+
+  function contextLabel(context) {
+    if (context === 'quick') return 'Quick start action';
+    if (context === 'native') return 'Native setting';
+    if (context && context.indexOf('snippet-') === 0) return 'Related decision';
+    return 'Recommendation';
+  }
+
+  var sheetContext = '';
+  function showDecision(index) {
+    var decision = decisionById(sheetList[index]);
+    if (!decision) return;
+    sheetIndex = index;
+    document.getElementById('decision-position').textContent = contextLabel(sheetContext) + ' ' + (index + 1) + ' of ' + sheetList.length + ' · ' + decision.findings.join(' · ');
+    document.getElementById('decision-dialog-title').textContent = decision.id + ' · ' + decision.title;
+    document.getElementById('decision-dialog-body').innerHTML = '<p class="sheet-action">' + escapeHTML(firstSentence(decision.what)) + '</p>' + decisionFields(decision, 'h3');
+    var prev = document.getElementById('decision-prev');
+    var next = document.getElementById('decision-next');
+    prev.hidden = index === 0;
+    next.hidden = index >= sheetList.length - 1;
+    var after = decisionById(sheetList[index + 1]);
+    next.textContent = after ? 'Next: ' + after.title : 'Next';
+    document.getElementById('decision-dialog-body').scrollTop = 0;
+  }
+
+  function openSheet(dialog, trigger) {
+    sheetReturnFocus = trigger || document.activeElement;
+    if (typeof dialog.showModal === 'function') { if (!dialog.open) dialog.showModal(); }
+    else dialog.setAttribute('open', '');
+    var heading = dialog.querySelector('h2[tabindex]');
+    if (heading) heading.focus();
+  }
+
+  function bindSheets() {
+    var decisionDialog = document.getElementById('decision-dialog');
+    document.addEventListener('click', function (event) {
+      var trigger = event.target.closest('[data-open-decision]');
+      if (!trigger || event.metaKey || event.ctrlKey || event.shiftKey || event.button > 0) return;
+      event.preventDefault();
+      sheetContext = trigger.dataset.context || '';
+      sheetList = contextList(sheetContext);
+      var index = sheetList.indexOf(trigger.dataset.openDecision);
+      if (index < 0) { sheetList = [trigger.dataset.openDecision]; index = 0; }
+      showDecision(index);
+      openSheet(decisionDialog, trigger);
+    });
+    document.getElementById('decision-next').addEventListener('click', function () { showDecision(sheetIndex + 1); document.getElementById('decision-dialog-title').focus(); });
+    document.getElementById('decision-prev').addEventListener('click', function () { showDecision(sheetIndex - 1); document.getElementById('decision-dialog-title').focus(); });
+    document.getElementById('about-open').addEventListener('click', function (event) { openSheet(document.getElementById('about-dialog'), event.currentTarget); });
+    document.querySelectorAll('dialog.side-sheet').forEach(function (dialog) {
+      dialog.addEventListener('click', function (event) { if (event.target === dialog) dialog.close(); });
+      dialog.querySelectorAll('[data-close-dialog]').forEach(function (button) { button.addEventListener('click', function () { dialog.close(); }); });
+      dialog.addEventListener('close', function () {
+        if (sheetReturnFocus && typeof sheetReturnFocus.focus === 'function') sheetReturnFocus.focus();
+        sheetReturnFocus = null;
+      });
+    });
+  }
+
+  function bindSidebar() {
+    var toggle = document.getElementById('sidebar-toggle');
+    var nav = document.getElementById('section-nav');
+    var current = document.getElementById('sidebar-current');
+    var links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+    var mobile = window.matchMedia('(max-width: 959px)');
+    function setOpen(open) {
+      toggle.setAttribute('aria-expanded', String(open));
+      nav.classList.toggle('is-open', open);
+    }
+    toggle.addEventListener('click', function () { setOpen(toggle.getAttribute('aria-expanded') !== 'true'); });
+    links.forEach(function (link) {
+      link.addEventListener('click', function () { if (mobile.matches) setOpen(false); });
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && nav.classList.contains('is-open')) { setOpen(false); toggle.focus(); }
+    });
+    var sections = links.map(function (link) { return document.getElementById(link.getAttribute('href').slice(1)); }).filter(Boolean);
+    function mark() {
+      var line = (parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 88) + 48, active = null;
+      sections.forEach(function (section) { if (section.getBoundingClientRect().top <= line) active = section; });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) active = sections[sections.length - 1];
+      links.forEach(function (link) {
+        var on = active && link.getAttribute('href') === '#' + active.id;
+        if (on) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current');
+      });
+      var label = active ? nav.querySelector('a[href="#' + active.id + '"] .nav-text').firstChild.textContent : 'Start';
+      current.textContent = label;
+    }
+    var ticking = false;
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; window.requestAnimationFrame(function () { mark(); ticking = false; }); } }, { passive: true });
+    mark();
+    // "Next section" links keep the route forward visible at the end of each section.
+    sections.forEach(function (section, i) {
+      var next = sections[i + 1];
+      if (!next) return;
+      var label = nav.querySelector('a[href="#' + next.id + '"] .nav-text').firstChild.textContent;
+      var p = document.createElement('p');
+      p.className = 'next-section';
+      p.innerHTML = '<a href="#' + next.id + '">Next: ' + escapeHTML(label) + ' <span aria-hidden="true">→</span></a>';
+      section.appendChild(p);
     });
   }
 
@@ -1064,6 +1263,8 @@ window.__assetUrl = function (p) {
     bindPrintActions();
     bindRecommendationDisclosure();
     bindDialog();
+    bindSheets();
+    bindSidebar();
   }
 
   render();
